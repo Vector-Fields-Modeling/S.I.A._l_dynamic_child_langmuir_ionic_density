@@ -6,7 +6,7 @@ This component implements the coupled analytical modeling of the **dynamic ionic
 
 The script renders a high-resolution temporal evolution profile from $0$ to $400\ \text{ns}$:
 
-* **Dynamic Child-Langmuir Density ($J_{CL,\text{ionic}}(t)$):** Tracks the space-charge-limited ionic current density from its initial baseline threshold ($J_{CL}(0) = 16,934.89\ \text{A/m}^2$, or $5.93\ \text{A}$ across $A_{\text{plasma}} = 3.5 \times 10^{-4}\ \text{m}^2$) through its nonlinear rise.
+* **Dynamic Child-Langmuir Density $\(J_{CL,\text{ionic}}(t)\)$:** Tracks the space-charge-limited ionic current density from its initial baseline threshold ($J_{CL}(0) = 16,934.89\ \text{A/m}^2$, or $5.93\ \text{A}$ across $A_{\text{plasma}} = 3.5 \times 10^{-4}\ \text{m}^2$) through its nonlinear rise.
 * **Dynamic Zenith & Transit Collapse:** Identifies the peak current density zenith ($J_{CL} \approx 62.78\ \text{kA/m}^2$, $I_{\max} \approx 22\ \text{A}$) at $t = 327\ \text{ns}$ prior to full gap closure and anodic impact at the critical transit time $\tau \approx 383.7\ \text{ns}$.
 
 ## 🛠️ Technical Details & Specifications
