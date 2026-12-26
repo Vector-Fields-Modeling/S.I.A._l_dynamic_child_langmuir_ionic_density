@@ -1,6 +1,6 @@
 # Dynamic Ionic Child-Langmuir Current Density — Coupled Plasma Expansion Model
 
-This component implements the coupled analytical modeling of the **dynamic ionic Child-Langmuir current density** ($J_{CL,\text{ionic}}(t)$) during the adiabatic expansion of a singly-ionized tungsten ($W^+$) plasma across an ultra-high vacuum (UHV) inter-electrode gap. It resolves the competing dynamics between effective gap contraction and capacitive potential decay.
+This component implements the coupled analytical modeling of the **dynamic ionic Child-Langmuir current density** $\(J_{CL,\text{ionic}}(t)\)$ during the adiabatic expansion of a singly-ionized tungsten ($W^+$) plasma across an ultra-high vacuum (UHV) inter-electrode gap. It resolves the competing dynamics between effective gap contraction and capacitive potential decay.
 
 ## 📊 Visual Output
 
