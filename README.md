@@ -1,17 +1,17 @@
 # Dynamic Ionic Child-Langmuir Current Density — Coupled Plasma Expansion Model
 
-This component implements the coupled analytical modeling of the **dynamic ionic Child-Langmuir current density** $\(J_{CL,\text{ionic}}(t)\)$ during the adiabatic expansion of a singly-ionized tungsten ($W^+$) plasma across an ultra-high vacuum (UHV) inter-electrode gap. It resolves the competing dynamics between effective gap contraction and capacitive potential decay.
+This component implements the coupled analytical modeling of the **dynamic ionic Child-Langmuir current density** $\(J_{\text{CL},\text{ionic}}(t)\)$ during the adiabatic expansion of a singly-ionized tungsten ($\text{W}^+$) plasma across an ultra-high vacuum (UHV) inter-electrode gap. It resolves the competing dynamics between effective gap contraction and capacitive potential decay.
 
 ## 📊 Visual Output
 
 The script renders a high-resolution temporal evolution profile from $0$ to $400\ \text{ns}$:
 
-* **Dynamic Child-Langmuir Density $\(J_{CL,\text{ionic}}(t)\)$:** Tracks the space-charge-limited ionic current density from its initial baseline threshold ($J_{CL}(0) = 16,934.89\ \text{A/m}^2$, or $5.93\ \text{A}$ across $A_{\text{plasma}} = 3.5 \times 10^{-4}\ \text{m}^2$) through its nonlinear rise.
+* **Dynamic Child-Langmuir Density $\(J_{\text{CL},\text{ionic}}(t)\)$:** Tracks the space-charge-limited ionic current density from its initial baseline threshold ($J_{CL}(0) = 16,934.89\ \text{A/m}^2$, or $5.93\ \text{A}$ across $A_{\text{plasma}} = 3.5 \times 10^{-4}\ \text{m}^2$) through its nonlinear rise.
 * **Dynamic Zenith & Transit Collapse:** Identifies the peak current density zenith ($J_{CL} \approx 62.78\ \text{kA/m}^2$, $I_{\max} \approx 22\ \text{A}$) at $t = 327\ \text{ns}$ prior to full gap closure and anodic impact at the critical transit time $\tau \approx 383.7\ \text{ns}$.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Models effective gap contraction via $d_{\text{eff}}(t) = d - c_{\text{exp}} t$ ($d = 1.6315\ \text{mm}$, $c_{\text{exp}} = 4252\ \text{m/s}$) coupled with Leyden jar capacitive voltage decay $V(t)$ ($V_0 = 50\ \text{kV}$, $C_{\text{filtro}} = 100\ \text{pF}$) to evaluate $J_{CL}(t) = K_{CL} V(t)^{3/2} / d_{\text{eff}}(t)^2$.
+* **Mathematical Foundations:** Models effective gap contraction via $d_{\text{eff}}(t) = d - c_{\text{exp}} t$ ($d = 1.6315\ \text{mm}$, $c_{\text{exp}} = 4252\ \text{m/s}$) coupled with Leyden jar capacitive voltage decay $V(t)$ ($V_0 = 50\ \text{kV}$, $C_{\text{filtro}} = 100\ \text{pF}$) to evaluate $J_{\text{CL}}(t) = K_{\text{CL}} V(t)^{3/2} / d_{\text{eff}}(t)^2$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Computes analytical arrays across 1,200 temporal nodes, prints initial and peak density metrics to the console, and renders a 300 DPI annotated plot.
 
