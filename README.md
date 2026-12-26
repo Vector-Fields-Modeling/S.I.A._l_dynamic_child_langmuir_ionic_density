@@ -11,7 +11,7 @@ The script renders a high-resolution temporal evolution profile from $0$ to $400
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Models effective gap contraction via $d_{\text{eff}}(t) = d - c_{\text{exp}} t$ ($d = 1.6315\ \text{mm}$, $c_{\text{exp}} = 4252\ \text{m/s}$) coupled with Leyden jar capacitive voltage decay $V(t)$ ($V_0 = 50\ \text{kV}$, $C_{\text{filtro}} = 100\ \text{pF}$) to evaluate $J_{\text{CL}}(t) = K_{\text{CL}} V(t)^{3/2} / d_{\text{eff}}(t)^2$.
+* **Mathematical Foundations:** Models effective gap contraction via $d_{\text{eff}}(t) = d - c_{\text{exp}} t$ ($d = 1.6315\ \text{mm}$, $c_{\text{exp}} = 4252\ \text{m/s}$) coupled with Leyden jar capacitive voltage decay $V(t)$ ($V_0 = 50\ \text{kV}$, $C_{\text{filter}} = 100\ \text{pF}$) to evaluate $J_{\text{CL}}(t) = K_{\text{CL}} V(t)^{3/2} / d_{\text{eff}}(t)^2$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Computes analytical arrays across 1,200 temporal nodes, prints initial and peak density metrics to the console, and renders a 300 DPI annotated plot.
 
